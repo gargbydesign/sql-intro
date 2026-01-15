@@ -9,4 +9,7 @@
 -- | 2020 | Chicago White Sox |
 -- +------+-------------------+
 
-
+Select year, name 
+FROM teams 
+where park = 'Guaranteed Rate Field'
+;
