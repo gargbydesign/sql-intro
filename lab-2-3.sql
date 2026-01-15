@@ -6,9 +6,8 @@
 -- | 2017 | Chicago White Sox |
 -- +------+-------------------+
 
-SELECT year, name 
+SELECT year, name
 FROM teams
-ORDER BY year
-WHERE name = 'U.S. Cellular Field'
-LIMIT 1
-;
+WHERE park = 'U.S. Cellular Field'
+ORDER BY year DESC
+LIMIT 1;
